@@ -1,0 +1,6 @@
+{
+  "name": "J. Hermés Interiors",
+  "description": "Premium Nairobi furniture showroom featuring imported European craftsmanship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
